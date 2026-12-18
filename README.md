@@ -22,7 +22,6 @@
 - 🤝 Open to **internships and collaborations** in full-stack development 
 - 🎮 Fun fact: When I'm not coding, you'll probably find me exploring indie gems, solving puzzles, and getting lost in retro and simulation games on itch.io.
 
----
 
 ## 🛠️ Tech Stack
 
@@ -67,7 +66,6 @@
 
 </div>
 
----
 
 ## 📊 GitHub Stats
 
