@@ -71,8 +71,8 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=sheetal-gupta-2105&show_icons=true&hide_border=true&bg_color=0d0d1a&title_color=e6228a&text_color=8be9fd&icon_color=e6228a&ring_color=e6228a" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheetal-gupta-2105&layout=compact&hide_border=true&bg_color=0d0d1a&title_color=e6228a&text_color=8be9fd" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=sheetal-gupta-2105&show_icons=true&hide_border=true&bg_color=0d0d1a&title_color=e6228a&text_color=8be9fd&icon_color=e6228a&ring_color=e6228a" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sheetal-gupta-2105&layout=compact&hide_border=true&bg_color=0d0d1a&title_color=e6228a&text_color=8be9fd" />
 
 <img src="https://streak-stats.demolab.com?user=sheetal-gupta-2105&hide_border=true&background=0d0d1a&ring=e6228a&fire=e6228a&currStreakLabel=f1fa8c&sideLabels=e6228a&currStreakNum=f1fa8c&sideNums=e6228a&dates=8be9fd" />
 
